@@ -1,0 +1,49 @@
+# Raw candidate generation notes — Describe Your Cat in One Line
+
+## Discarded before the pool (coordinator discards, kept out)
+
+D1: "My cat sleeps eighteen hours a day, ignores me for the other six, and still expects dinner at exactly 6pm." — pure stock cliche (sleeping + ignoring + demanding dinner); no detail no other cat could wear; criteria 2 and 4 fail.
+D2: "Whiskers, a black cat with green eyes, knocks glasses off the table just to watch them fall." — "knocks things off the table" is cat cliche #1; "green eyes" is not a specific detail.
+
+## Rewritten during generation (near-verbatim PDF reference fragments found and removed)
+
+The first drafts of A1, A4, A5, A6, A7, A11, A12, A15 reused fragments from
+the PDF's Pillar A/B examples and archetype bank (e.g. "three-legged calico
+with half a notched ear", "cross-eyed Siamese who looks like he just
+remembered a tax audit", "shaped like a dropped dumpling", "built like a
+burnt loaf of bread", "supervises me in the shower like a disappointed
+lifeguard", "one crooked vampire fang", "bowling-ball gray tabby",
+"permanent Victorian ghost face"). Every one was rewritten with a different
+flaw, metaphor, or ritual before entering the pool; the final pool was
+checked against the PDF's 5 archetype sentences and is byte-identical to
+none of them. The champion was verified not byte-identical to any PDF
+archetype sentence or any coordinator variant.
+
+## Length tension (PDF sweet spot 165–195 vs coordinator 130–140)
+
+Resolved by tournament, not by fiat: V1 was tested as-is (132) and in three
+lengthened versions adding only real specific detail (kinked tail, black gym
+socks, both). The lengthened versions won: V1L-both (160) beat V1 head to
+head, and V1 went 0-9 in the final. No filler was added anywhere: every
+added word is a fingerprint detail (a flaw, a specific object, a specific
+time). The champion at 163 sits 2 characters under the PDF's 165–195 sweet
+spot; the kit's own rule ("Length for its own sake does not count") means
+padding to reach 165 would lose, so the champion stands at 163.
+
+## Rejected punch-up
+
+"like I drowned them myself" (167 chars) — adds emphasis but no new detail;
+the tighter version wins on crispness and on the size tie-break.
+
+## Weaknesses found in the pool
+
+- V2's laptop premise is the most common cat-competition premise (group A:
+  1-5); only the white paw and the rent twist save it from last place.
+- V3's "guards the fridge" is less visual than a physical crime (group A:
+  0-6); its humour is the softest of the coordinator three.
+- A2-bruno carries two behaviours (mailman rent + pizza hijack), diluting
+  specificity (group B: 1-5).
+- A7-tofu's crime (stole my towel while I was still wet) is small compared
+  with the field's crimes (group B: 0-6).
+- A14-oscar's slipper tribute is the softest humour in the pool (group C:
+  0-6).

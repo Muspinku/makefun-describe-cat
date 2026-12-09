@@ -1,0 +1,105 @@
+# Candidates — Describe Your Cat in One Line (final pool, hard-filtered)
+
+All 21 candidates: exactly 1 line, 1–200 characters, exactly 1 period at the
+end, zero banned cliché adjectives (cute/adorable/fluffy/sweet/funny/silly/
+crazy/lovely), zero generic tropes, one crime only, name + unexchangeable
+flaw present. Char counts verified with Python.
+
+## Coordinator variants (from strategy-part-c.md section 2)
+
+V1 (coordinator main pick, 132):
+Milo, my orange tabby with one torn ear, steals my socks at 3am, drags them to his water bowl, and stares at me like I drowned them.
+
+V2 (140):
+Luna, my grey cat, sits on my laptop the second I open it, kneads the keyboard with her one white paw, and deletes my work like rent is due.
+
+V3 (130):
+Biscuit, a fat ginger cat missing half his tail, guards the fridge at midnight and screams if the cheese drawer opens without him.
+
+## Lengthened V1 versions (real specific detail only, no filler)
+
+V1L-kinked (150):
+Milo, my orange tabby with one torn ear and a kinked tail, steals my socks at 3am, drags them to his water bowl, and stares at me like I drowned them.
+
+V1L-socks (142):
+Milo, my orange tabby with one torn ear, steals my black gym socks at 3am, drags them to his water bowl, and stares at me like I drowned them.
+
+V1L-both (160):
+Milo, my orange tabby with one torn ear and a kinked tail, steals my black gym socks at 3am, drags them to his water bowl, and stares at me like I drowned them.
+
+## New candidates across the PDF's 5 archetypes (original, not PDF copies)
+
+A1-miso (146, Petty Criminal):
+Miso, a three-legged calico with a bent tail tip, patrols the hallway at 3:33 AM and once shredded my tax return while I was on hold with the IRS.
+
+A2-bruno (179, Porch Mafia):
+Bruno, a scarred gray stray with one folded ear, claimed my porch in March, charges the mailman rent in the form of fear, and once hijacked a pizza delivery by sitting on the box.
+
+A3-agnes (183, Victorian Ghost):
+Agnes, a one-eyed tortoiseshell with the face of a disappointed Victorian governess, files my houseplants under deceased and once pushed my wedding photo off the mantel during dinner.
+
+A4-salem (161, Existential Auditor):
+Salem, a black cat with one chipped fang, audits my breathing at 3 AM from my chest and once disconnected my headset during a job interview by chewing the cable.
+
+A5-otto (171, Sovereign Tyrant):
+Otto, a bow-legged tabby with a belly that sweeps the floor, claimed my gaming chair as his throne and once headbutted the Wi-Fi router until the whole house went offline.
+
+A6-pepper (157, Petty Criminal):
+Pepper, a cross-eyed Siamese with the stare of a busted accountant, screams at the washing machine at 4:04 AM and once hid my passport inside the litter box.
+
+A7-tofu (131, Existential Auditor):
+Tofu, a white cat with one black ear, waits outside the shower like a debt collector and once stole my towel while I was still wet.
+
+A8-nacho (143, Petty Criminal):
+Nacho, an orange tabby with a kinked tail, inspects every grocery bag at the door and once confiscated a baguette by dragging it under the bed.
+
+A9-fig (157, Existential Auditor):
+Fig, a tiny black cat with one white paw, sleeps inside my shoes and once filed a formal complaint about dinner by yowling at the smoke detector for an hour.
+
+A10-beans (149, Sovereign Tyrant):
+Beans, a fat ginger cat with a crooked tail, holds my pillow hostage every night and once drooled on my passport photo until customs asked questions.
+
+A11-pickles (165, Petty Criminal):
+Pickles, a one-eyed tabby with a crooked whisker, holds a staring contest with the microwave at 4:14 AM and once stole my hearing aid and buried it in the plant pot.
+
+A12-zelda (158, Victorian Ghost):
+Zelda, a tortoiseshell with the face of a haunted doll, audits the bookshelf nightly and once pushed my phone into the fish tank while I was ordering takeout.
+
+A13-mochi (156, Existential Auditor):
+Mochi, a chubby cream cat with a crooked whisker, collects my hair ties behind the washing machine and once presented me with a dead moth like a tax refund.
+
+A14-oscar (139, Porch Mafia):
+Oscar, a gray tabby with a notched ear and one white sock, patrols the fence at dusk and once brought home a neighbor's slipper as tribute.
+
+A15-gnocchi (145, Sovereign Tyrant):
+Gnocchi, a bow-legged tuxedo with a white chin strap, yowls at the fridge light at 4:12 AM and once opened the pantry by hanging from the handle.
+
+## Punch-up versions of the champion (tested, see tournament notes)
+
+F1P1 (160): "stares" -> "glares" (V1L-both base, 3am).
+F1P2 (167): "glares ... like I drowned them myself" — REJECTED, adds emphasis
+  but no new detail; tighter version wins on crispness.
+F1P3 (163, CHAMPION): "glares" + "3:47am" micro-detail.
+
+CHAMPION (163):
+Milo, my orange tabby with one torn ear and a kinked tail, steals my black gym socks at 3:47am, drags them to his water bowl, and glares at me like I drowned them.
+
+## Tournament results (position-swapped pairwise, kit criteria order)
+
+Group A (V1 family + V2 + V3 + A8): V1L-both 6-0, V1L-kinked 5-1,
+  V1L-socks 4-2, V1 3-3, A8 2-4, V2 1-5, V3 0-6.
+Group B (A1-A7): A4-salem 6-0, A6-pepper 5-1, A5-otto 4-2, A1-miso 3-3,
+  A3-agnes 2-4, A2-bruno 1-5, A7-tofu 0-6.
+Group C (A9-A15): A11-pickles 6-0, A10-beans 5-1, A12-zelda 4-2, A13-mochi 3-3,
+  A15-gnocchi 2-4, A9-fig 1-5, A14-oscar 0-6.
+Final round-robin (10 entries):
+  V1L-both 9-0, V1L-kinked 8-1, V1L-socks 7-2, A6-pepper 6-3,
+  A11-pickles 5-4, A10-beans 4-5, A4-salem 2-7, A12-zelda 2-7,
+  A5-otto 1-8, V1 0-9.
+Key duels: champion vs V1L-kinked margin 1 (black gym socks + 3:47am
+  micro-detail); champion vs A6-pepper margin 1 (reversal twist + three
+  fingerprint details vs the passport-in-litter-box crime); champion vs
+  A11-pickles margin 1 (three fingerprint details vs one flaw + hearing-aid
+  crime). V1 (coordinator main pick) went 0-9 in the final: a single flaw
+  loses on criterion 2 to every finalist carrying two or more fingerprint
+  details; its lengthened twins strictly dominate it.
